@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @alec-scott
-- 👀 I’m interested in renewable energy, trading bots and stumbling my way through code.
-- 🌱 I’m currently a University Engineering Student (@UNSW)... currently learning everything coding, I am a complete novice!
-- :crayon: I'm currently writing a thesis on Autonomus Solar Plant Inspections. 
-- 💞️ I’m looking to collaborate on ... anything!
+- 👀 I’m interested in renewable energy, cleantech, home automation and tinkering.
+- 🌱 I’m currently a Sustainability Professional - connect with me on [LinkedIn](https://www.linkedin.com/in/akrscott/).
+- 🛠️ All repo's hosted here are personal projects.
 
 
 <!---
